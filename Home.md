@@ -4,7 +4,7 @@ Welcome to the LDAP-Project wiki!
 
 ## Overview
 
-This project involves the creation of a virtual LDAP server using VirtualBox, based on an Ubuntu Bionic server. The server is provisioned with Vagrant, leveraging various scripts and configuration files for setup. The LDAP server domain name is **hamster.panzer**.
+This project involves the creation of a virtual LDAP server using VirtualBox, based on an Ubuntu Bionic server. The server is provisioned with Vagrant, leveraging various scripts and configuration files for setup. The LDAP server domain name is **hamster.panzer**. Further deatails can be found in the documentation in this repository.
 
 ## Table of Contents
 
