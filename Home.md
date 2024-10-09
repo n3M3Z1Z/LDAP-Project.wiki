@@ -100,6 +100,35 @@ Contributions are welcome! Please follow the established workflow and adhere to 
 ## License
 This project is licensed under the MIT License. See the LICENSE file for details.
 
+## Glossary
+
+- **LDAP (Lightweight Directory Access Protocol)**: A protocol used for accessing and managing directory information services over an Internet Protocol (IP) network.
+
+- **VirtualBox**: A free and open-source virtualization software that allows you to run multiple operating systems on a single physical machine.
+
+- **Vagrant**: A tool for building and managing virtualized development environments, allowing for easy setup and configuration of software.
+
+- **ClamAV**: An open-source antivirus engine designed for detecting and removing malware, including viruses and trojans.
+
+- **ClamAV Daemon**: A background service that allows on-demand scanning of files and directories with ClamAV.
+
+- **Snort**: An open-source intrusion detection and prevention system (IDPS) capable of performing real-time traffic analysis and packet logging.
+
+- **Suricata**: A high-performance network threat detection engine that functions as an IDS, IPS, and network security monitoring (NSM) solution.
+
+- **Fail2Ban**: A log-parsing application that protects servers from brute-force attacks by banning IP addresses that exhibit malicious behavior.
+
+- **rkhunter**: A tool that scans for rootkits, backdoors, and possible local exploits on a Unix-like system.
+
+- **AppArmor**: A Linux security module that provides a mandatory access control framework, allowing the system to restrict program capabilities.
+
+- **UFW (Uncomplicated Firewall)**: A user-friendly front-end for managing iptables firewall rules in Ubuntu and other Linux distributions.
+
+- **BorgBackup**: A deduplicating backup program that supports encrypted backups and is designed for efficient storage.
+
+- **Threat Dragon NG**: An open-source threat modeling tool used for identifying potential security threats and documenting mitigations.
+
+
 
 
 
